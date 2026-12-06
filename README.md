@@ -766,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [0715-range-module](https://github.com/Thanu624/LeetCode/tree/master/0715-range-module) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Thanu624/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Bracket Sequences
 |  |
@@ -784,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0715-range-module](https://github.com/Thanu624/LeetCode/tree/master/0715-range-module) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Thanu624/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -822,6 +824,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/Thanu624/LeetCode/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/Thanu624/LeetCode/tree/master/0355-design-twitter) |
+| [0715-range-module](https://github.com/Thanu624/LeetCode/tree/master/0715-range-module) |
 ## Topological Sort
 |  |
 | ------- |
